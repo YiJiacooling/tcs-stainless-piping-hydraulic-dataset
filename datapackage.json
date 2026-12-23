@@ -1,0 +1,41 @@
+{
+  "name": "tcs-stainless-piping-hydraulic-reference-dataset",
+  "title": "TCS Secondary-Loop Stainless Piping Hydraulic & Velocity Reference Dataset (40 kW-10 MW, DI Water vs. PG25)",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "description": "Reproducible engineering reference dataset comparing Deionized (DI) Water and inhibited PG25 (25% propylene glycol by mass) across ASTM A312 304L/316L Schedule 10S stainless steel piping from 40 kW racks to 10 MW AI data center clusters.",
+  "keywords": [
+    "direct liquid cooling",
+    "technology cooling system",
+    "data center piping",
+    "ASTM A312 316L",
+    "PG25 propylene glycol",
+    "Darcy-Weisbach pressure drop",
+    "ASHRAE TC 9.9",
+    "hydraulics"
+  ],
+  "contributors": [
+    {
+      "title": "YiJia Cooling Engineering Team",
+      "organization": "Foshan Yijia Pipe Industry Co., Ltd.",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "tcs_sizing_reference_di_vs_pg25",
+      "path": "tcs_sizing_reference_di_vs_pg25.csv",
+      "format": "csv"
+    },
+    {
+      "name": "coolant_properties_di_vs_pg25",
+      "path": "coolant_properties_di_vs_pg25.csv",
+      "format": "csv"
+    },
+    {
+      "name": "astm_a312_sch10s_pipe_dimensions",
+      "path": "astm_a312_sch10s_pipe_dimensions.csv",
+      "format": "csv"
+    }
+  ]
+}
